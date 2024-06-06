@@ -1,5 +1,10 @@
-https://stackoverflow.com/questions/48649230/how-to-update-chromedriver-on-ubuntu
+### workaround
+```
+sudo apt remove chromium-driver
+sudo apt install chromium-driver
+```
 
+### https://stackoverflow.com/questions/48649230/how-to-update-chromedriver-on-ubuntu
 ```
 $ wget https://chromedriver.storage.googleapis.com/2.35/chromedriver_linux64.zip
 $ unzip chromedriver_linux64.zip
