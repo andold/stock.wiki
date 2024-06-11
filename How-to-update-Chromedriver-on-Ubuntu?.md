@@ -1,8 +1,11 @@
-### workaround
+### in linux
 ```
 sudo apt remove chromium-driver
 sudo apt install chromium-driver
 ```
+
+### in windows
+- https://googlechromelabs.github.io/chrome-for-testing/
 
 ### https://stackoverflow.com/questions/48649230/how-to-update-chromedriver-on-ubuntu
 ```
