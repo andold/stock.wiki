@@ -20,11 +20,11 @@ Host outofcoding.github.com
 #        User {github 계정}
 #        IdentityFile {github 계정에 대한 ssh key 파일 위치}
 
-Host github.com-test
-        HostName github.com
-        User test
-        IdentityFile ~/.ssh/test_rsa
-
+Host github.com-helper
+        HostName github.com-helper
+        User andold
+        IdentityFile ~/.ssh/github_helper
+$ ssh -T git@github.com-helper
 $ git clone git@github.com-helper:andold/household-helper.git
 ```
 
