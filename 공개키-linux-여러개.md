@@ -24,4 +24,8 @@ Host github.com-test
         HostName github.com
         User test
         IdentityFile ~/.ssh/test_rsa
+
+$ git clone git@github.com-helper:andold/household-helper.git
 ```
+
+- cf) https://blog.naver.com/pjt3591oo/222829633043
